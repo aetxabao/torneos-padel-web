@@ -1,0 +1,79 @@
+* {
+    box-sizing: border-box;
+    cursor: default;
+    -webkit-user-select: none;
+    -khtml-user-select: none;
+    -moz-user-select: -moz-none;
+    -o-user-select: none;
+    user-select: none;
+}
+body {
+    background: black;
+    background-image: url("/imgs/bgs/fondo.png");
+    background-size:cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    font-family: Arial, sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 92vh;
+}
+
+.login-container {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    width: 340px;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 20px;
+    -webkit-text-stroke-width: 1px; /* Ancho del contorno */
+    -webkit-text-stroke-color: black; /* Color del contorno */
+    color: #f4a460;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.form-group input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    text-align: center;
+    font-size: 16px;
+    width: 60px;
+}
+
+.btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #f4a460;
+    color: black;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.msg-error {
+    margin: 0;
+    background-color: #ffffff;
+    opacity: 0.6;
+    color: red;
+    border: 2px solid #333;
+    font-size: 16px;
+    font-weight: bold;
+    width: 100%;
+    text-align: center;
+}

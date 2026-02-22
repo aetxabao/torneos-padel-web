@@ -1,0 +1,49 @@
+[2026-02-22 09:40:21] [INFO ] [Main: 26] ARRANCANDO APLICACION MODO WEB
+[2026-02-22 09:40:41] [INFO ] [MainController: 27] iniciar
+[2026-02-22 09:40:57] [INFO ] [MainController: 27] iniciar
+[2026-02-22 09:41:59] [INFO ] [MainController: 37] autenticar
+[2026-02-22 09:41:59] [INFO ] [MainController: 46] alias: admin AUTH
+[2026-02-22 09:42:36] [INFO ] [AdmController: 44] gestionarMenuAdm: Salir 1
+[2026-02-22 09:42:36] [INFO ] [MainController: 27] iniciar
+[2026-02-22 09:42:42] [INFO ] [MainController: 37] autenticar
+[2026-02-22 09:42:42] [INFO ] [MainController: 46] alias: admin AUTH
+[2026-02-22 09:45:30] [INFO ] [AdmController: 44] gestionarMenuAdm: Salir 1
+[2026-02-22 09:45:30] [INFO ] [MainController: 27] iniciar
+[2026-02-22 09:45:37] [INFO ] [MainController: 37] autenticar
+[2026-02-22 09:45:37] [INFO ] [MainController: 46] alias: joalau NO AUTH
+[2026-02-22 09:46:00] [INFO ] [MainController: 37] autenticar
+[2026-02-22 09:46:00] [INFO ] [MainController: 46] alias: admin NO AUTH
+[2026-02-22 09:46:08] [INFO ] [MainController: 37] autenticar
+[2026-02-22 09:46:08] [INFO ] [MainController: 46] alias: admin AUTH
+[2026-02-22 09:49:25] [INFO ] [AdmController: 44] gestionarMenuAdm: Ver resultados 1
+[2026-02-22 09:50:51] [INFO ] [AdmController: 44] gestionarMenuAdm: Salir 1
+[2026-02-22 09:50:51] [INFO ] [MainController: 27] iniciar
+[2026-02-22 09:50:57] [INFO ] [MainController: 27] iniciar
+[2026-02-22 09:53:47] [INFO ] [MainController: 37] autenticar
+[2026-02-22 09:53:47] [INFO ] [MainController: 46] alias: admin AUTH
+[2026-02-22 09:53:51] [INFO ] [AdmController: 44] gestionarMenuAdm: Ver resultados 1
+[2026-02-22 09:54:01] [INFO ] [AdmController: 44] gestionarMenuAdm: Avanzar fase 1
+[2026-02-22 10:18:21] [INFO ] [Main: 26] ARRANCANDO APLICACION MODO WEB
+[2026-02-22 10:18:35] [INFO ] [MainController: 28] iniciar
+[2026-02-22 10:18:41] [INFO ] [MainController: 38] autenticar
+[2026-02-22 10:18:41] [INFO ] [MainController: 47] alias: admin AUTH
+[2026-02-22 10:19:35] [INFO ] [AdmController: 44] gestionarMenuAdm: Crear torneo 2
+[2026-02-22 10:20:17] [INFO ] [AdmController: 94] gestionarCrearTorneo: Turismo 25 null   
+[2026-02-22 10:21:22] [INFO ] [AdmController: 94] gestionarCrearTorneo: Bebercio 25 on   
+[2026-02-22 15:13:23] [INFO ] [Main: 26] ARRANCANDO APLICACION MODO WEB
+[2026-02-22 15:13:33] [INFO ] [MainController: 28] iniciar
+[2026-02-22 15:13:39] [INFO ] [MainController: 38] autenticar
+[2026-02-22 15:13:39] [INFO ] [MainController: 47] alias: admin AUTH
+[2026-02-22 15:13:43] [INFO ] [AdmController: 44] gestionarMenuAdm: Crear torneo 1
+[2026-02-22 15:13:50] [INFO ] [AdmController: 94] gestionarCrearTorneo: Bebercio 25 null   
+[2026-02-22 19:52:27] [INFO ] [Main: 26] ARRANCANDO APLICACION MODO WEB
+[2026-02-22 19:52:42] [INFO ] [MainController: 28] iniciar
+[2026-02-22 19:52:48] [INFO ] [MainController: 38] autenticar
+[2026-02-22 19:52:48] [INFO ] [MainController: 47] alias: admin NO AUTH
+[2026-02-22 19:52:53] [INFO ] [MainController: 38] autenticar
+[2026-02-22 19:52:53] [INFO ] [MainController: 47] alias: admin AUTH
+[2026-02-22 19:53:07] [INFO ] [AdmController: 44] gestionarMenuAdm: Borrar torneo 1
+[2026-02-22 19:53:20] [INFO ] [AdmController: 44] gestionarMenuAdm: Crear torneo 1
+[2026-02-22 19:53:46] [INFO ] [AdmController: 94] gestionarCrearTorneo: Turismo 25 on   
+[2026-02-22 19:53:54] [INFO ] [AdmController: 94] gestionarCrearTorneo: Siesta 25 on   
+[2026-02-22 19:57:06] [INFO ] [AdmController: 94] gestionarCrearTorneo: Siesta 25 null   
